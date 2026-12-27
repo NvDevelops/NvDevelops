@@ -1,16 +1,21 @@
-## Hi there 👋
+# Nv.
+*Student of the medium.*
 
-<!--
-**NvDevelops/NvDevelops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an independent game developer interested in understanding
+the medium as a whole, from programming and game design to
+visual art and music.
 
-Here are some ideas to get you started:
+I primarily work with Roblox and Godot, with a particular
+interest in progression systems, interconnected mechanics,
+and intentional game design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- Developing Studbound.
+- Exploring and prototyping gameplay systems.
+- Expanding my understanding of game development.
+
+### Interests
+- Game design and development
+- Systems design and balancing
+- 3D modeling and environment design
+- Music composition and sound design
