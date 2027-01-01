@@ -5,9 +5,8 @@ I'm an independent game developer interested in understanding
 the medium as a whole, from programming and game design to
 visual art and music.
 
-I primarily work with Roblox and Godot, with a particular
-interest in progression systems, interconnected mechanics,
-and intentional game design.
+I primarily work with Roblox, with a particular
+interest in intentional game design.
 
 ### Currently
 - Developing Studbound.
