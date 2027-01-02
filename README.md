@@ -8,6 +8,8 @@ visual art and music.
 I primarily work with Roblox, with a particular
 interest in intentional game design.
 
+No I do not use AI. I believe the value of creation extends beyond the finished product. I prefer to learn, create, and overcome challenges through my own efforts rather than rely on generative AI. The joy is in learning, and the bliss is in creating.
+
 ### Currently
 - Developing Studbound.
 - Exploring and prototyping gameplay systems.
